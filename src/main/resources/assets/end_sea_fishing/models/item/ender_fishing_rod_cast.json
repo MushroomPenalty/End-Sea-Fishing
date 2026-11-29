@@ -1,0 +1,6 @@
+{
+    "parent": "end_sea_fishing:item/ender_fishing_rod",
+    "textures": {
+        "layer0": "end_sea_fishing:item/ender_fishing_rod_cast"
+    }
+}

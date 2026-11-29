@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "end_sea_fishing:fishing/vanilla/junk",
+          "weight": 90,
+          "quality": -2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "end_sea_fishing:fishing/vanilla/treasure",
+          "weight": 10,
+          "quality": 2
+        }
+      ]
+    }
+  ]
+}

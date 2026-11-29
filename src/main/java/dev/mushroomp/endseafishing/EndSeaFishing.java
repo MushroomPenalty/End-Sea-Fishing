@@ -1,0 +1,46 @@
+package dev.mushroomp.endseafishing;
+
+import dev.mushroomp.endseafishing.content.EnderFishingHookEntity;
+import dev.mushroomp.endseafishing.content.EnderFishingRodItem;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredItem;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+@Mod(EndSeaFishing.MODID)
+public final class EndSeaFishing {
+    public static final String MODID = "end_sea_fishing";
+
+    public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
+    public static final DeferredRegister<EntityType<?>> ENTITY_TYPES = DeferredRegister.create(Registries.ENTITY_TYPE, MODID);
+    public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, MODID);
+
+    public static final DeferredItem<EnderFishingRodItem> ENDER_FISHING_ROD = ITEMS.register("ender_fishing_rod", () -> new EnderFishingRodItem(new Item.Properties().durability(64)));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<EnderFishingHookEntity>> ENDER_FISHING_HOOK = ENTITY_TYPES.register("ender_fishing_hook", () -> EntityType.Builder.<EnderFishingHookEntity>of(EnderFishingHookEntity::new, MobCategory.MISC)
+            .noSummon()
+            .sized(0.25F, 0.25F)
+            .clientTrackingRange(4)
+            .updateInterval(5)
+            .build(MODID + ":ender_fishing_hook"));
+
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = CREATIVE_MODE_TABS.register("main", () -> CreativeModeTab.builder()
+            .title(Component.translatable("itemGroup.end_sea_fishing"))
+            .icon(() -> new ItemStack(ENDER_FISHING_ROD.get()))
+            .displayItems((parameters, output) -> output.accept(ENDER_FISHING_ROD.get()))
+            .build());
+
+    public EndSeaFishing(IEventBus modEventBus) {
+        ITEMS.register(modEventBus);
+        ENTITY_TYPES.register(modEventBus);
+        CREATIVE_MODE_TABS.register(modEventBus);
+    }
+}

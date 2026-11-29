@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:chorus_fruit" },
+        { "type": "minecraft:item", "name": "minecraft:chorus_flower" },
+        { "type": "minecraft:item", "name": "minecraft:end_stone" },
+        { "type": "minecraft:item", "name": "minecraft:shulker_shell" },
+        { "type": "minecraft:item", "name": "minecraft:ender_pearl" },
+        { "type": "minecraft:item", "name": "minecraft:dragon_breath" }
+      ]
+    }
+  ]
+}

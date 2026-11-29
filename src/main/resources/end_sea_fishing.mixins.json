@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.mushroomp.endseafishing.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "endsea.EndSeaShadowRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

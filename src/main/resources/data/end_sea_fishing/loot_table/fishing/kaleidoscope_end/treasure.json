@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:generic",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "end_sea_fishing:fishing/end_city_single",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:elytra",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kaleidoscope_end:void_conch",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "kaleidoscope_end:ender_dragon_smithing_template",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}
