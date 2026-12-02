@@ -2,11 +2,7 @@ package dev.mushroomp.endseafishing.endsea;
 
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.vertex.BufferBuilder;
-import com.mojang.blaze3d.vertex.BufferUploader;
-import com.mojang.blaze3d.vertex.DefaultVertexFormat;
-import com.mojang.blaze3d.vertex.Tesselator;
-import com.mojang.blaze3d.vertex.VertexFormat;
+import com.mojang.blaze3d.vertex.*;
 import dev.mushroomp.endseafishing.EndSeaFishingConfig;
 import foundry.veil.api.client.render.framebuffer.AdvancedFbo;
 import net.minecraft.client.Minecraft;
@@ -23,9 +19,8 @@ import org.lwjgl.opengl.GL11;
 public final class EntityShadowProxies {
     private static final int SEGMENTS = 12;
     private static final float TAU = (float) (Math.PI * 2.0);
-    private static final double END_SEA_VISUAL_Y = -42D;
     private static final double MIN_PROXY_DEPTH = 0.5;
-    private static final double MAX_PROXY_DEPTH = 127.0;
+    private static final double MAX_PROXY_DEPTH = 140.0;
 
     private EntityShadowProxies() {
     }
@@ -59,7 +54,7 @@ public final class EntityShadowProxies {
         boolean hasVertices = false;
 
         if (scale >= 256F) {
-            float seaY = (float) (END_SEA_VISUAL_Y - cameraPosition.y);
+            float seaY = (float) (EndSea.visualY(level) - cameraPosition.y);
             float seaRadius = 256.0F;
             addSquare(builder, seaY, seaRadius, 1F);
             hasVertices = true;
@@ -78,11 +73,9 @@ public final class EntityShadowProxies {
                 relativeY = Mth.clamp(relativeY, MIN_PROXY_DEPTH, MAX_PROXY_DEPTH);
 
                 // 随下落，海视觉效果范围变大
-                float h = (float) (entity.getY() - END_SEA_VISUAL_Y);
+                float h = (float) (entity.getY() - EndSea.visualY(level));
                 float b = entity.getBbWidth();
-
                 float hc = Mth.clamp(h, 0.0F, scale);
-
                 float alpha = 1.0F - hc / scale;
                 float radius = scale * b - (b - 0.12F) * hc;
                 // 尽力了，deepseek也尽力了
