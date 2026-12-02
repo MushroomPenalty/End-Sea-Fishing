@@ -10,13 +10,22 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.config.ModConfig;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 @Mod(EndSeaFishing.MODID)
 public final class EndSeaFishing {
+    public EndSeaFishing(IEventBus modEventBus, ModContainer modContainer) {
+        ITEMS.register(modEventBus);
+        ENTITY_TYPES.register(modEventBus);
+        CREATIVE_MODE_TABS.register(modEventBus);
+
+        modContainer.registerConfig(ModConfig.Type.CLIENT, EndSeaFishingConfig.SPEC);
+    }
     public static final String MODID = "end_sea_fishing";
 
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MODID);
@@ -37,10 +46,4 @@ public final class EndSeaFishing {
             .icon(() -> new ItemStack(ENDER_FISHING_ROD.get()))
             .displayItems((parameters, output) -> output.accept(ENDER_FISHING_ROD.get()))
             .build());
-
-    public EndSeaFishing(IEventBus modEventBus) {
-        ITEMS.register(modEventBus);
-        ENTITY_TYPES.register(modEventBus);
-        CREATIVE_MODE_TABS.register(modEventBus);
-    }
 }
