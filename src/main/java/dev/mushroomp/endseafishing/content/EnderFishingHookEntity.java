@@ -372,7 +372,7 @@ public class EnderFishingHookEntity extends FishingHook {
                     .withParameter(LootContextParams.ATTACKING_ENTITY, player)
                     .withLuck((float) this.luckBonus + player.getLuck())
                     .create(LootContextParamSets.FISHING);
-            boolean isInEndSea = this.getY() <= EndSea.startY(this.level()) && EndSea.levelHasEndSea(this.level());
+            boolean isInEndSea = this.getY() <= EndSea.actualY(this.level()) && EndSea.levelHasEndSea(this.level());
 
             ResourceKey<LootTable> lootTableResourceKey = EndSea.FISHING_LOOT_TABLE;
             if (isInEndSea) {

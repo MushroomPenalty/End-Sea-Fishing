@@ -28,12 +28,12 @@ public final class EndSea {
         else return true;
     }
 
-    public static double startY(Level level) {
+    public static double actualY(Level level) {
         EndSeaPhysics physics = EndSeaPhysicsData.of(level);
         return physics != null ? physics.startY() : END_SEA_ACTUAL_Y;
     }
 
     public static double visualY(Level level) {
-        return startY(level) + (END_SEA_VISUAL_Y - END_SEA_ACTUAL_Y);
+        return actualY(level) + (END_SEA_VISUAL_Y - END_SEA_ACTUAL_Y);
     }
 }
