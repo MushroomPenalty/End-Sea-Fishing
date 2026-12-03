@@ -1,5 +1,5 @@
 {
-  "itemGroup.end_sea_fishing": "صيد سمك بحر الإند",
-  "item.end_sea_fishing.ender_fishing_rod": "صنارة صيد الإند",
-  "entity.end_sea_fishing.ender_fishing_hook": "خطاف صيد الإند"
+  "itemGroup.end_sea_fishing": "صيد السمك في بحر الإند",
+  "item.end_sea_fishing.ender_fishing_rod": "صنارة صيد الإندر",
+  "entity.end_sea_fishing.ender_fishing_bobber": "عوامة صيد الإندر"
 }

@@ -34,12 +34,12 @@ public final class EndSeaFishing {
 
     public static final DeferredItem<EnderFishingRodItem> ENDER_FISHING_ROD = ITEMS.register("ender_fishing_rod", () -> new EnderFishingRodItem(new Item.Properties().durability(64)));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<EnderFishingHookEntity>> ENDER_FISHING_HOOK = ENTITY_TYPES.register("ender_fishing_hook", () -> EntityType.Builder.<EnderFishingHookEntity>of(EnderFishingHookEntity::new, MobCategory.MISC)
+    public static final DeferredHolder<EntityType<?>, EntityType<EnderFishingHookEntity>> ENDER_FISHING_HOOK = ENTITY_TYPES.register("ender_fishing_bobber", () -> EntityType.Builder.<EnderFishingHookEntity>of(EnderFishingHookEntity::new, MobCategory.MISC)
             .noSummon()
             .sized(0.25F, 0.25F)
             .clientTrackingRange(4)
             .updateInterval(5)
-            .build(MODID + ":ender_fishing_hook"));
+            .build(MODID + ":ender_fishing_bobber"));
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> TAB = CREATIVE_MODE_TABS.register("main", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemGroup.end_sea_fishing"))

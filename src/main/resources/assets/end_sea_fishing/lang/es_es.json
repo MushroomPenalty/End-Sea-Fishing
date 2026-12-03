@@ -1,5 +1,5 @@
 {
-  "itemGroup.end_sea_fishing": "Pesca en el mar del End",
-  "item.end_sea_fishing.ender_fishing_rod": "Caña de pescar del End",
-  "entity.end_sea_fishing.ender_fishing_hook": "Anzuelo de pesca del End"
+  "itemGroup.end_sea_fishing": "Pesca en el Mar del End",
+  "item.end_sea_fishing.ender_fishing_rod": "Caña de pescar de Ender",
+  "entity.end_sea_fishing.ender_fishing_bobber": "Flotador de pesca de Ender"
 }
