@@ -115,5 +115,4 @@ side = "BOTH"
 config="${mod_id}.mixins.json"
 
 [[accessTransformers]]
-# This is relative to the root of the jar file!!!
 file="META-INF/accesstransformer.cfg"
