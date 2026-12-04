@@ -115,4 +115,4 @@ side = "BOTH"
 config="${mod_id}.mixins.json"
 
 [[accessTransformers]]
-file="templates/META-INF/accesstransformer.cfg"
+file="resources/META-INF/accesstransformer.cfg"
