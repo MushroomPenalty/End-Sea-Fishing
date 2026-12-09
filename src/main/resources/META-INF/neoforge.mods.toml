@@ -111,6 +111,13 @@ versionRange = "${aeronautics_version_range}"
 ordering = "AFTER"
 side = "BOTH"
 
+[[dependencies.${ mod_id }]]
+modId = "touhou_little_maid"
+type = "optional"
+versionRange = "${tlm_version_range}"
+ordering = "AFTER"
+side = "BOTH"
+
 [[mixins]]
 config="${mod_id}.mixins.json"
 

@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "Pesca nel Mare dell'End",
   "item.end_sea_fishing.ender_fishing_rod": "Canna da Pesca Ender",
-  "entity.end_sea_fishing.ender_fishing_bobber": "Galleggiante da Pesca Ender"
+  "entity.end_sea_fishing.ender_fishing_bobber": "Galleggiante da Pesca Ender",
+
+  "task.end_sea_fishing.end_sea_fishing": "Pesca nel Mare dell'End",
+  "task.end_sea_fishing.end_sea_fishing.desc": "La domestica cercherà una sedia, si siederà e inizierà a pescare.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "Richiede una Canna da Pesca Ender nella mano principale."
 }

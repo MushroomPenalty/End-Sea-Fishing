@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "End Sea Fishing",
   "item.end_sea_fishing.ender_fishing_rod": "Ender Fishing Rod",
-  "entity.end_sea_fishing.ender_fishing_bobber": "Ender Fishing Bobber"
+  "entity.end_sea_fishing.ender_fishing_bobber": "Ender Fishing Bobber",
+
+  "task.end_sea_fishing.end_sea_fishing": "End Sea Fishing",
+  "task.end_sea_fishing.end_sea_fishing.desc": "The maid will find a chair and sit on it, then start fishing.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "Requires an Ender Fishing Rod in the main hand."
 }

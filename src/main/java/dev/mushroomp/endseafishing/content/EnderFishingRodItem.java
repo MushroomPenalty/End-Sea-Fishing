@@ -1,5 +1,6 @@
 package dev.mushroomp.endseafishing.content;
 
+import com.github.tartaricacid.touhoulittlemaid.entity.passive.EntityMaid;
 import dev.mushroomp.endseafishing.EndSeaFishing;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
@@ -14,6 +15,7 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.gameevent.GameEvent;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.event.EventHooks;
 import org.jetbrains.annotations.NotNull;
 
@@ -40,7 +42,7 @@ public class EnderFishingRodItem extends FishingRodItem {
         } else {
             level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.FISHING_BOBBER_THROW, SoundSource.NEUTRAL, 0.5F, 0.4F / (level.getRandom().nextFloat() * 0.4F + 0.8F));
             if (level instanceof ServerLevel serverlevel) {
-                int j = (int)(EnchantmentHelper.getFishingTimeReduction(serverlevel, itemstack, player) * 20.0F);
+                int j = (int) (EnchantmentHelper.getFishingTimeReduction(serverlevel, itemstack, player) * 20.0F);
                 int k = EnchantmentHelper.getFishingLuckBonus(serverlevel, itemstack, player);
                 level.addFreshEntity(new EnderFishingHookEntity(EndSeaFishing.ENDER_FISHING_HOOK.get(), level, player, k, j));
             }
@@ -52,6 +54,7 @@ public class EnderFishingRodItem extends FishingRodItem {
         return InteractionResultHolder.sidedSuccess(itemstack, level.isClientSide());
     }
 
+    // Decides if the rod is cast: updates texture.
     public static float getCastProperty(ItemStack stack, LivingEntity entity) {
         if (entity == null) {
             return 0.0F;
@@ -63,8 +66,15 @@ public class EnderFishingRodItem extends FishingRodItem {
             offHand = false;
         }
 
-        return (mainHand || offHand)
-                && entity instanceof Player player
-                && player.fishing != null ? 1.0F : 0.0F;
+        if (mainHand || offHand) {
+            if (entity instanceof Player player)
+                return player.fishing != null ? 1.0F : 0.0F;
+            else if (ModList.get().isLoaded("touhou_little_maid")) {
+                if (entity instanceof EntityMaid maid)
+                    return maid.fishing != null ? 1.0F : 0.0F;
+            }
+        }
+
+        return 0.0F;
     }
 }

@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "Рыбалка в Море Энда",
   "item.end_sea_fishing.ender_fishing_rod": "Удочка Края",
-  "entity.end_sea_fishing.ender_fishing_bobber": "Поплавок Края"
+  "entity.end_sea_fishing.ender_fishing_bobber": "Поплавок Края",
+
+  "task.end_sea_fishing.end_sea_fishing": "Рыбалка в Море Энда",
+  "task.end_sea_fishing.end_sea_fishing.desc": "Служанка найдёт стул, сядет на него и начнёт рыбачить.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "Требуется удочка Края в основной руке."
 }

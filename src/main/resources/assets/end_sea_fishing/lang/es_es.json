@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "Pesca en el Mar del End",
   "item.end_sea_fishing.ender_fishing_rod": "Caña de pescar de Ender",
-  "entity.end_sea_fishing.ender_fishing_bobber": "Flotador de pesca de Ender"
+  "entity.end_sea_fishing.ender_fishing_bobber": "Flotador de pesca de Ender",
+
+  "task.end_sea_fishing.end_sea_fishing": "Pesca en el Mar del End",
+  "task.end_sea_fishing.end_sea_fishing.desc": "La doncella buscará una silla, se sentará en ella y comenzará a pescar.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "Requiere una caña de pescar de Ender en la mano principal."
 }

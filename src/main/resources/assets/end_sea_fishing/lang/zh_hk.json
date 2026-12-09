@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "終界海垂釣",
   "item.end_sea_fishing.ender_fishing_rod": "終界釣竿",
-  "entity.end_sea_fishing.ender_fishing_bobber": "終界浮標"
+  "entity.end_sea_fishing.ender_fishing_bobber": "終界浮標",
+
+  "task.end_sea_fishing.end_sea_fishing": "終界海垂釣",
+  "task.end_sea_fishing.end_sea_fishing.desc": "女僕會尋找椅子並坐在上面，然後開始釣魚。",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "需要主手持有終界釣竿。"
 }

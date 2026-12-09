@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "صيد السمك في بحر الإند",
   "item.end_sea_fishing.ender_fishing_rod": "صنارة صيد الإندر",
-  "entity.end_sea_fishing.ender_fishing_bobber": "عوامة صيد الإندر"
+  "entity.end_sea_fishing.ender_fishing_bobber": "عوامة صيد الإندر",
+
+  "task.end_sea_fishing.end_sea_fishing": "صيد السمك في بحر الإند",
+  "task.end_sea_fishing.end_sea_fishing.desc": "ستبحث الخادمة عن كرسي وتجلس عليه، ثم تبدأ الصيد.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "يتطلب صنارة صيد الإندر في اليد الرئيسية."
 }

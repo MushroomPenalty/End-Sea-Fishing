@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "엔드 바다 낚시",
   "item.end_sea_fishing.ender_fishing_rod": "엔더 낚싯대",
-  "entity.end_sea_fishing.ender_fishing_bobber": "엔더 낚시찌"
+  "entity.end_sea_fishing.ender_fishing_bobber": "엔더 낚시찌",
+
+  "task.end_sea_fishing.end_sea_fishing": "엔드 바다 낚시",
+  "task.end_sea_fishing.end_sea_fishing.desc": "메이드는 의자를 찾아 앉은 뒤 낚시를 시작합니다.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "주 손에 엔더 낚싯대가 필요합니다."
 }

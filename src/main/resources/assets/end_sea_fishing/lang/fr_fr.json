@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "Pêche dans la Mer de l'End",
   "item.end_sea_fishing.ender_fishing_rod": "Canne à pêche Ender",
-  "entity.end_sea_fishing.ender_fishing_bobber": "Flotteur de pêche Ender"
+  "entity.end_sea_fishing.ender_fishing_bobber": "Flotteur de pêche Ender",
+
+  "task.end_sea_fishing.end_sea_fishing": "Pêche dans la Mer de l'End",
+  "task.end_sea_fishing.end_sea_fishing.desc": "La servante cherchera une chaise, s'y assoira, puis commencera à pêcher.",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "Nécessite une canne à pêche Ender dans la main principale."
 }

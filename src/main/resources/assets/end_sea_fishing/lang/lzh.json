@@ -1,5 +1,9 @@
 {
-  "itemGroup.end_sea_fishing": "終界海垂釣",
+  "itemGroup.end_sea_fishing": "終界海渔",
   "item.end_sea_fishing.ender_fishing_rod": "終眇渔竿",
-  "entity.end_sea_fishing.ender_fishing_bobber": "終眇氾標"
+  "entity.end_sea_fishing.ender_fishing_bobber": "終眇氾標",
+
+  "task.end_sea_fishing.end_sea_fishing": "終界海渔",
+  "task.end_sea_fishing.end_sea_fishing.desc": "丫鬟將尋椅而坐漁",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "持終眇渔竿於利手"
 }

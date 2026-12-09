@@ -1,5 +1,9 @@
 {
   "itemGroup.end_sea_fishing": "ジ・エンド海釣り",
   "item.end_sea_fishing.ender_fishing_rod": "エンダー釣り竿",
-  "entity.end_sea_fishing.ender_fishing_bobber": "エンダー浮き"
+  "entity.end_sea_fishing.ender_fishing_bobber": "エンダー浮き",
+
+  "task.end_sea_fishing.end_sea_fishing": "ジ・エンド海釣り",
+  "task.end_sea_fishing.end_sea_fishing.desc": "メイドは椅子を見つけて座り、釣りを始めます。",
+  "task.end_sea_fishing.end_sea_fishing.condition.has_ender_fishing_rod": "メインハンドにエンダー釣り竿が必要です。"
 }
