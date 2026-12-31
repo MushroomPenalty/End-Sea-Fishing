@@ -3,6 +3,7 @@ package dev.mushroomp.endseafishing.endsea;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.entity.EntityType;
@@ -26,10 +27,9 @@ public class PlacingBoatOnEndSea {
     @SubscribeEvent
     public static void placingBoatOnEndSea(PlayerInteractEvent.RightClickItem event) {
         Player player = event.getEntity();
-        if (player instanceof LocalPlayer) return;
+        if (!(player instanceof ServerPlayer serverPlayer)) return;
 
-        Level level = player.level();
-        if (level.isClientSide()) return;
+        Level level = serverPlayer.level();
         ServerLevel serverLevel = (ServerLevel) level;
 
         Vec3 playerEyePos = player.getEyePosition(1.0F);
